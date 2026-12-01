@@ -6,3 +6,6 @@ tests/output/*.*
 .venv/
 *.pyc
 __pychache__/
+
+# imported renovate just recipes (fetched from https://github.com/bennettoxford/renovate-config)
+justfile.renovate
