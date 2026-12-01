@@ -1,8 +1,8 @@
 import 'justfile.base'
 import? 'justfile.renovate'
 
-set dotenv-load := true
-set positional-arguments := true
+set dotenv-load
+set positional-arguments
 
 export DOCKER_BUILDKIT := "1"
 export BUILD_DATE := `echo $(date +'%y-%m-%dT%H:%M:%S.%3NZ')`
