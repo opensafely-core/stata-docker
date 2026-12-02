@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 # check=error=true
 #################################################
 #
@@ -26,7 +26,7 @@
 # Create base image with python installed.
 # All Dockerfiles should start from the base-docker image
 
-FROM ghcr.io/opensafely-core/base-action:22.04 AS base-python
+FROM ghcr.io/opensafely-core/base-action:22.04@sha256:470a19c355115e5fe68520778a289cc3e8e840b2b6cdbf596777cb51ab129c59 AS base-python
 
 
 # we are going to use an apt cache on the host, so disable the default debian
@@ -78,7 +78,7 @@ ENV UV_PROJECT_ENVIRONMENT="/opt/venv"
 # See: https://github.com/moby/buildkit/issues/2412 for more info
 #
 #
-FROM ghcr.io/astral-sh/uv:0.13 AS uv-cli
+FROM ghcr.io/astral-sh/uv:0.13@sha256:9a080616fc96583cc7014041433121eec66b0e00d255a25b4d9ba81397716fbb AS uv-cli
 
 ##################################################
 #
