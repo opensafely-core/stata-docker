@@ -5,9 +5,9 @@ cfgv==3.5.0
 colorama==0.4.6 ; sys_platform == 'win32'
     # via pytest
 coverage==7.18.0
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
-filelock==4.4.1
+filelock==4.6.1
     # via
     #   python-discovery
     #   virtualenv
@@ -21,7 +21,7 @@ packaging==26.4
     # via
     #   pytest
     #   virtualenv
-platformdirs==4.14.10
+platformdirs==4.15.1
     # via virtualenv
 pluggy==1.7.0
     # via pytest
@@ -31,10 +31,10 @@ pyarrow==26.0.1
 pygments==2.21.0
     # via pytest
 pytest==9.2.0
-python-discovery==1.9.11
+python-discovery==1.9.14
     # via virtualenv
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via pre-commit
 ruff==0.15.22
-virtualenv==21.17.0
+virtualenv==21.18.1
     # via pre-commit
